@@ -1,3 +1,3 @@
 Welcome to the AIFrameSharpNonCommercialRus wiki!
 
-[dd](/AIFrameSharpNonCommercialRus/wiki/ww)
+[dd](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/ww)
