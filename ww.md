@@ -1,1 +1,1 @@
-w
+/aiframesharp/AIFrameSharpNonCommercialRus/wiki/ww
