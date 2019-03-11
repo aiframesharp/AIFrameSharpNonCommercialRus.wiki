@@ -8,7 +8,7 @@
 * Regression
 
 ## Классы:
-Distance
-GradientDecent
-GradientDecentDataset
-LinearAutocoder
+* Distance
+* 👍 GradientDecent
+* GradientDecentDataset
+* 🥇 LinearAutocoder
