@@ -45,7 +45,7 @@ InformationBlock
 
 IntervalData
 
-Matrix
+[Matrix](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.Matrix)
 
 Sound
 
