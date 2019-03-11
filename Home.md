@@ -53,7 +53,7 @@ Tensor
 
 Var
 
-Vector
+[Vector](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.Vector)
 
 WindowForFFT
 
