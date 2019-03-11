@@ -2,7 +2,7 @@ Welcome to the AIFrameSharpNonCommercialRus wiki!
 
 ## **Пространства имен:**
 
-AdditionalFunctions
+[AdditionalFunctions](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AdditionalFunctions)
 
 Algebra
 
