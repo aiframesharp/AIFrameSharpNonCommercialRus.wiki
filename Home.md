@@ -2,31 +2,31 @@ Welcome to the AIFrameSharpNonCommercialRus wiki!
 
 ## **Пространства имен:**
 
-[AdditionalFunctions](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AdditionalFunctions)
+[AdditionalFunctions](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AdditionalFunctions) — Дополнительные функции, которые выполняются поэлементно
 
-Algebra
+Algebra — На данный момент там только метод Крамера
 
-AlgorAnalise
+AlgorAnalise — Методы анализа алгоритмов, использую их в своей диссертации, вряд ли кому-нибудь пригодится.
 
-Approximation
+Approximation — Аппроксимация
 
-Charts
+[Charts](/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.Charts) — методы работы с графиками
 
-Combinatorics
+Combinatorics — Комбинаторика
 
-ComputerVision
+ComputerVision — Компьютерное зрение
 
-HMM
+HMM — Марковские модели текста
 
-ML
+ML — Машинное обучение
 
-NLP
+NLP — обработка естественного языка
 
-Signals
+Signals — цифровая обработка сигналов(генерация, фильтрация, преобразование Гильберта, кепстральное, DCT, вейвлеты)
 
-SparseData
+SparseData — работа с разреженными векторами
 
-Statistics
+Statistics — Математическая статистика
 
 
 ## **Классы:**
