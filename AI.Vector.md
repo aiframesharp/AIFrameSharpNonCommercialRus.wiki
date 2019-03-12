@@ -20,7 +20,7 @@ Vector(System.Double a)
 
 
 
-Vector(System.Int32 int32)
+* Vector(System.Int32 int32)
 Описание:  Создает вектор с нулями размерности n 
 
 Параметры:
@@ -29,7 +29,7 @@ Vector(System.Int32 int32)
 
 
 
-Vector(System.Double[] double[])
+* Vector(System.Double[] double[])
 Описание:  Создает вектор на основе массива 
 
 Параметры:
@@ -38,7 +38,7 @@ Vector(System.Double[] double[])
 
 
 
-Vector(System.String[] strVector)
+* Vector(System.String[] strVector)
 Описание:  Создает вектор на основе строк, где каждая строка представляет число double 
 
 Параметры:
@@ -47,7 +47,7 @@ Vector(System.String[] strVector)
 
 
 
-Vector(System.String textPath, System.Char separator)
+* Vector(System.String textPath, System.Char separator)
 Описание:  Создает вектор на основе текстового файла, где лежат числа double 
 
 Параметры:
@@ -58,7 +58,7 @@ Vector(System.String textPath, System.Char separator)
 
 
 
-Vector(System.String textPath)
+* Vector(System.String textPath)
 Описание:  Создает вектор на основе текстового файла, каждая строка представляет число double 
 
 Параметры:
@@ -70,17 +70,17 @@ Vector(System.String textPath)
 
 
 
-GetEnumerator()
+* GetEnumerator()
 Описание:  Enumerator 
 
 
 
-MoveNext()
+* MoveNext()
 Описание:  Перевод указателя на следующий элемент 
 
 
 
-IndexOf(System.Double item)
+* IndexOf(System.Double item)
 Описание:  Определяет индекс, аналог IndexValue 
 
 Параметры:
@@ -89,7 +89,7 @@ IndexOf(System.Double item)
 
 
 
-Insert(System.Int32 index, System.Double item)
+* Insert(System.Int32 index, System.Double item)
 Описание:  Добавление элемента после определенного индекса 
 
 Параметры:
@@ -100,7 +100,7 @@ Insert(System.Int32 index, System.Double item)
 
 
 
-RemoveAt(System.Int32 index)
+* RemoveAt(System.Int32 index)
 Описание:  Удаление по индексу 
 
 Параметры:
@@ -109,7 +109,7 @@ RemoveAt(System.Int32 index)
 
 
 
-Add(System.Double item)
+* Add(System.Double item)
 Описание:  Добавление элемента 
 
 Параметры:
@@ -118,14 +118,14 @@ Add(System.Double item)
 
 
 
-Clear()
+* Clear()
 Описание:  Очистка вектора 
 
 Параметры:
 
 
 
-Contains(System.Double item)
+* Contains(System.Double item)
 Описание:  Проверяет, содержит ли вектор данный элемент 
 
 Параметры:
@@ -134,7 +134,7 @@ Contains(System.Double item)
 
 
 
-CopyTo(System.Double[] array, System.Int32 arrayIndex)
+* CopyTo(System.Double[] array, System.Int32 arrayIndex)
 Описание:  Копирование данных начиная с arrayIndex 
 
 Параметры:
@@ -145,7 +145,7 @@ CopyTo(System.Double[] array, System.Int32 arrayIndex)
 
 
 
-Remove(System.Double item)
+* Remove(System.Double item)
 Описание:  Удаляет первое вхождение item 
 
 Параметры:
@@ -154,13 +154,13 @@ Remove(System.Double item)
 
 
 
-Sort()
+* Sort()
 Описание:  Сортировка 
 
 
 
 
-IndexDel(System.Int32 index)
+* IndexDel(System.Int32 index)
 Описание:  Удаление по индексу 
 
 Параметры:
@@ -169,7 +169,7 @@ IndexDel(System.Int32 index)
 
 
 
-Round(System.Int32 num)
+* Round(System.Int32 num)
 Описание:  Округление 
 
 Параметры:
@@ -177,7 +177,7 @@ Round(System.Int32 num)
 
 
 
-ElementDel(System.Double element)
+* ElementDel(System.Double element)
 Описание:  Удаление выбранного элемента 
 
 Параметры:
@@ -186,7 +186,7 @@ ElementDel(System.Double element)
 
 
 
-IndexValue(System.Double value)
+* IndexValue(System.Double value)
 Описание:  Выдает индекс по первому вхождению значения  
 
 Параметры:
@@ -195,7 +195,7 @@ IndexValue(System.Double value)
 
 
 
-ElementsDel(AI.Vector elements)
+* ElementsDel(AI.Vector elements)
 Описание:  Удаление выбранных элементов 
 
 Параметры:
@@ -204,12 +204,12 @@ ElementsDel(AI.Vector elements)
 
 
 
-PhaseUnwrap()
+* PhaseUnwrap()
 Описание:  Устранение разрыров фазы(метод не работает) 
 
 
 
-ElementsDel(System.Double[] elements)
+* ElementsDel(System.Double[] elements)
 Описание:  Удаление выбранных элементов 
 
 Параметры:
@@ -218,7 +218,7 @@ ElementsDel(System.Double[] elements)
 
 
 
-ElementsDel(System.Collections.Generic.List{System.Double} elements)
+* ElementsDel(System.Collections.Generic.List{System.Double} elements)
 Описание:  Удаление выбранных элементов 
 
 Параметры:
@@ -227,7 +227,7 @@ ElementsDel(System.Collections.Generic.List{System.Double} elements)
 
 
 
-SaveAsText(System.String path)
+* SaveAsText(System.String path)
 Описание:  Сохраняет вектор как текстовый файл 
 
 Параметры:
@@ -236,7 +236,7 @@ SaveAsText(System.String path)
 
 
 
-InsertDataInTheBeginning(System.Double data, AI.Vector vect)
+* InsertDataInTheBeginning(System.Double data, AI.Vector vect)
 Описание:  Вставляет значение в начало 
 
 Параметры:
@@ -247,7 +247,7 @@ InsertDataInTheBeginning(System.Double data, AI.Vector vect)
 
 
 
-GetInterval(System.Int32 a, System.Int32 b)
+* GetInterval(System.Int32 a, System.Int32 b)
 Описание:  Возвращает вектор в интервале [a;b] 
 
 Параметры:
@@ -258,19 +258,19 @@ GetInterval(System.Int32 a, System.Int32 b)
 
 
 
-Copy()
+* Copy()
 Описание:  Копирование вектора 
 
 
 
 
-Visual()
+* Visual()
 Описание:  Визуализация вектора 
 
 
 
 
-Visual(AI.Vector vector)
+* Visual(AI.Vector vector)
 Описание:  Визуализация вектора 
 
 Параметры:
@@ -278,18 +278,18 @@ Visual(AI.Vector vector)
 
 
 
-AddSimmetr()
+* AddSimmetr()
 Описание:  Добавление отраженного вектора 
 
 
 
 
-VisualD()
+* VisualD()
 Описание:  Визуализация вектора 
 
 
 
-Visual(AI.Vector vector, AI.Charts.Description description)
+* Visual(AI.Vector vector, AI.Charts.Description description)
 Описание:  Визуализация вектора 
 
 Параметры:
@@ -299,13 +299,13 @@ Visual(AI.Vector vector, AI.Charts.Description description)
 
 
 
-Revers()
+* Revers()
 Описание:  Реверс вектора 
 
 
 
 
-CutAndZero(System.Int32 n)
+* CutAndZero(System.Int32 n)
 Описание:  Дополнение нулями или обрезание до нужного размера  вектора. 
 
 Параметры:
@@ -314,7 +314,7 @@ CutAndZero(System.Int32 n)
 
 
 
-Shift(System.Int32 valueShift)
+* Shift(System.Int32 valueShift)
 Описание:  Сдвиг последовательности на определенное число Пример: последовательность 1 2 3 сдвинута на 2 это 0 0 1 2 3, на 4 это 0 0 0 0 1 2 3 
 
 Параметры:
@@ -323,12 +323,12 @@ Shift(System.Int32 valueShift)
 
 
 
-ToMatrix()
+* ToMatrix()
 Описание:  Преобразование вектора в матрицу 
 
 
 
-Decim(System.Int32 kDecim)
+* Decim(System.Int32 kDecim)
 Описание:  Децимация(прореживание) вектора 
 
 Параметры:
@@ -337,7 +337,7 @@ Decim(System.Int32 kDecim)
 
 
 
-InterpolayrZero(System.Int32 kInterp)
+* InterpolayrZero(System.Int32 kInterp)
 Описание:  Интерполяция полиномом нулевого порядка 
 
 Параметры:
@@ -346,18 +346,18 @@ InterpolayrZero(System.Int32 kInterp)
 
 
 
-AddOne()
+* AddOne()
 Описание:  Добавляет 1 в начало 
 
 
 
-Is0()
+* Is0()
 Описание:  Проверяет все ли элементы вектора нулевые 
 
 
 
 
-Is0(System.Int32 n)
+* Is0(System.Int32 n)
 Описание:  Проверяет нулевых элементов больше n 
 
 Параметры:
@@ -366,7 +366,7 @@ Is0(System.Int32 n)
 
 
 
-Save(System.String path)
+* Save(System.String path)
 Описание:  Сохранение вектора 
 
 Параметры:
@@ -375,7 +375,7 @@ Save(System.String path)
 
 
 
-Open(System.String path)
+* Open(System.String path)
 Описание:  Загрузка вектора 
 
 Параметры:
@@ -384,19 +384,19 @@ Open(System.String path)
 
 
 
-ToList()
+* ToList()
 Описание:  Преобразование вектора в структуру типа Listdouble  
 
 
 
 
-ToString()
+* ToString()
 Описание:  Выводит значение элементов вектора в виде строки 
 
 
 
 
-Equals(System.Object obj)
+* Equals(System.Object obj)
 Описание:  Эквивалентность 
 
 Параметры:
@@ -404,12 +404,12 @@ Equals(System.Object obj)
 
 
 
-GetHashCode()
+* GetHashCode()
 Описание:  Хэш-код 
 
 
 
-PlayVector(System.Int32 fd)
+* PlayVector(System.Int32 fd)
 Описание:  Проигрывание вектора 
 
 Параметры:
@@ -418,7 +418,7 @@ PlayVector(System.Int32 fd)
 
 
 
-TransformVector(System.Func{System.Double transformFunc)
+* TransformVector(System.Func{System.Double transformFunc)
 Описание:  Преобразование вектора 
 
 Параметры:
@@ -427,53 +427,53 @@ TransformVector(System.Func{System.Double transformFunc)
 
 
 
-Max()
+* Max()
 Описание:  Максимальное значение 
 
 
 
 
-Min()
+* Min()
 Описание:  Минимальное значение 
 
 
 
 
-Extend()
+* Extend()
 Описание:  Мат. ожидание 
 
 
 
 
-Sum()
+* Sum()
 Описание:  Сумма 
 
 
 
 
-Dispers()
+* Dispers()
 Описание:  Дисперсия 
 
 
 
 
-Std()
+* Std()
 Описание:  СКО 
 
 
 
 
-Norm()
+* Norm()
 Описание:  Норма вектора 
 
 
 
-Normalise()
+* Normalise()
 Описание:  Нормализация ско = 1, мат. ожидание 0 
 
 
 
-Normalise(AI.Vector vector, AI.Vector vector)
+* Normalise(AI.Vector vector, AI.Vector vector)
 Описание:  Нормализация по ансамблю ско = 1, мат. ожидание 0 
 
 Параметры:
@@ -484,7 +484,7 @@ Normalise(AI.Vector vector, AI.Vector vector)
 
 
 
-Concatinate(AI.Vector[] vectors)
+* Concatinate(AI.Vector[] vectors)
 Описание:  Конкатенация векторов 
 
 Параметры:
@@ -493,7 +493,7 @@ Concatinate(AI.Vector[] vectors)
 
 
 
-Seq0(System.Double step, System.Double end)
+* Seq0(System.Double step, System.Double end)
 Описание:  Последовательность начиная с нуля 
 
 Параметры:
@@ -504,7 +504,7 @@ Seq0(System.Double step, System.Double end)
 
 
 
-Time0(System.Double fd, System.Double t)
+* Time0(System.Double fd, System.Double t)
 Описание:  Массив отсчетов времени 
 
 Параметры:
@@ -515,7 +515,7 @@ Time0(System.Double fd, System.Double t)
 
 
 
-GetWindows(AI.Vector inp, System.Int32 w, System.Int32 step)
+* GetWindows(AI.Vector inp, System.Int32 w, System.Int32 step)
 Описание:  Разбивка на окна 
 
 Параметры:
@@ -528,22 +528,7 @@ GetWindows(AI.Vector inp, System.Int32 w, System.Int32 step)
 
 
 
-GetWindowsWithFunc(System.Func{AI.Vector transformer, AI.Vector} inp, AI.Vector w, System.Int32 step)
-Описание:  Разбивка на окна 
-
-Параметры:
-Имя параметра: transformer
-Описание параметра: Функция для трансформации векторов
-Имя параметра: inp
-Описание параметра: Вход
-Имя параметра: w
-Описание параметра: Длинна окна
-Имя параметра: step
-Описание параметра: шаг
-
-
-
-GetWindowsWithFuncVect(System.Func{AI.Vector transformer, System.Double} inp, AI.Vector w, System.Int32 step)
+* GetWindowsWithFunc(System.Func{AI.Vector transformer, AI.Vector} inp, AI.Vector w, System.Int32 step)
 Описание:  Разбивка на окна 
 
 Параметры:
@@ -558,7 +543,22 @@ GetWindowsWithFuncVect(System.Func{AI.Vector transformer, System.Double} inp, AI
 
 
 
-ScaleData(AI.Vector[] data)
+* GetWindowsWithFuncVect(System.Func{AI.Vector transformer, System.Double} inp, AI.Vector w, System.Int32 step)
+Описание:  Разбивка на окна 
+
+Параметры:
+Имя параметра: transformer
+Описание параметра: Функция для трансформации векторов
+Имя параметра: inp
+Описание параметра: Вход
+Имя параметра: w
+Описание параметра: Длинна окна
+Имя параметра: step
+Описание параметра: шаг
+
+
+
+* ScaleData(AI.Vector[] data)
 Описание:  Масштабирование данных 
 
 Параметры:
@@ -567,7 +567,7 @@ ScaleData(AI.Vector[] data)
 
 
 
-Mean(AI.Vector[] vectors)
+* Mean(AI.Vector[] vectors)
 Описание:  Усреднение по ансамблю 
 
 Параметры:
@@ -576,7 +576,7 @@ Mean(AI.Vector[] vectors)
 
 
 
-VectorFromWav(System.String pathToWavFile, System.Int32@ fd)
+* VectorFromWav(System.String pathToWavFile, System.Int32@ fd)
 Описание:  Загрузка звукового файла как вектора 
 
 Параметры:
@@ -587,7 +587,7 @@ VectorFromWav(System.String pathToWavFile, System.Int32@ fd)
 
 
 
-LoadAsBinary(System.String path)
+* LoadAsBinary(System.String path)
 Описание:  Загрузка вектора из массива double 
 
 Параметры:
@@ -596,7 +596,7 @@ LoadAsBinary(System.String path)
 
 
 
-SaveAsBinary(System.String path, AI.Vector vect)
+* SaveAsBinary(System.String path, AI.Vector vect)
 Описание:  Сохранение в массив double 
 
 Параметры:
@@ -607,7 +607,7 @@ SaveAsBinary(System.String path, AI.Vector vect)
 
 
 
-ListToVector(System.Collections.Generic.List{System.Double} doubles)
+* ListToVector(System.Collections.Generic.List{System.Double} doubles)
 Описание:  Преобразование List в вектор 
 
 Параметры:
@@ -616,7 +616,7 @@ ListToVector(System.Collections.Generic.List{System.Double} doubles)
 
 
 
-AddVector(AI.Vector startVector, AI.Vector addedVector)
+* AddVector(AI.Vector startVector, AI.Vector addedVector)
 Описание:  Вставляет отсчеты второго вектора, после отсчетов первого 
 
 Параметры:
@@ -630,7 +630,7 @@ AddVector(AI.Vector startVector, AI.Vector addedVector)
 
 
 
-AI.Vector A * AI.Vector B
+* AI.Vector A * AI.Vector B
 Описание:  Умножение 
 
 Параметры:
@@ -641,7 +641,7 @@ AI.Vector A * AI.Vector B
 
 
 
-AI.Vector A + AI.Vector B
+* AI.Vector A + AI.Vector B
 Описание:  Сложение 
 
 Параметры:
@@ -652,7 +652,7 @@ AI.Vector A + AI.Vector B
 
 
 
-AI.Vector A + System.Double k
+* AI.Vector A + System.Double k
 Описание:  Сложение 
 
 Параметры:
@@ -663,7 +663,7 @@ AI.Vector A + System.Double k
 
 
 
-System.Double A + AI.Vector k
+* System.Double A + AI.Vector k
 Описание:  Сложение 
 
 Параметры:
@@ -674,7 +674,7 @@ System.Double A + AI.Vector k
 
 
 
-A-k
+* A-k
 Описание:  Вычитание 
 
 Параметры:
@@ -685,7 +685,7 @@ A-k
 
 
 
-A-k
+* A-k
 Описание:  Вычитание 
 
 Параметры:
@@ -696,7 +696,7 @@ A-k
 
 
 
- \- (AI.VectorA)
+* \- (AI.VectorA)
 Описание:  Отрицание 
 
 Параметры:
@@ -705,7 +705,7 @@ A-k
 
 
 
-AI.Vector A / AI.Vector B
+* AI.Vector A / AI.Vector B
 Описание:  Деление 
 
 Параметры:
@@ -716,7 +716,7 @@ AI.Vector A / AI.Vector B
 
 
 
-A-B
+* A-B
 Описание:  Вычитание 
 
 Параметры:
@@ -727,7 +727,7 @@ A-B
 
 
 
-System.Double A * AI.Vector k
+* System.Double A * AI.Vector k
 Описание:  Умножение 
 
 Параметры:
@@ -738,7 +738,7 @@ System.Double A * AI.Vector k
 
 
 
-AI.Vector A * System.Double k
+* AI.Vector A * System.Double k
 Описание:  Умножение 
 
 Параметры:
@@ -749,7 +749,7 @@ AI.Vector A * System.Double k
 
 
 
-System.Double A / AI.Vector k
+* System.Double A / AI.Vector k
 Описание:  Деление 
 
 Параметры:
@@ -760,7 +760,7 @@ System.Double A / AI.Vector k
 
 
 
-AI.Vector A / System.Double k
+* AI.Vector A / System.Double k
 Описание:  Деление 
 
 Параметры:
@@ -771,7 +771,7 @@ AI.Vector A / System.Double k
 
 
 
-AI.Vector A ^ System.Double k
+* AI.Vector A ^ System.Double k
 Описание:  Возведение в степень 
 
 Параметры:
@@ -782,7 +782,7 @@ AI.Vector A ^ System.Double k
 
 
 
-System.Double A ^ AI.Vector k
+* System.Double A ^ AI.Vector k
 Описание:  Возведение в степень 
 
 Параметры:
@@ -793,7 +793,7 @@ System.Double A ^ AI.Vector k
 
 
 
-AI.Vector A ^ AI.Vector B
+* AI.Vector A ^ AI.Vector B
 Описание:  Возведение в степень 
 
 Параметры:
@@ -804,7 +804,7 @@ AI.Vector A ^ AI.Vector B
 
 
 
-AI.Vector k % System.Double A
+* AI.Vector k % System.Double A
 Описание:  Остаток от деления 
 
 Параметры:
@@ -815,7 +815,7 @@ AI.Vector k % System.Double A
 
 
 
-System.Double k % AI.Vector A
+* System.Double k % AI.Vector A
 Описание:  Остаток от деления 
 
 Параметры:
@@ -826,7 +826,7 @@ System.Double k % AI.Vector A
 
 
 
-AI.Vector A % AI.Vector B
+* AI.Vector A % AI.Vector B
 Описание:  Остаток от деления поэлементно 
 
 Параметры:
@@ -837,7 +837,7 @@ AI.Vector A % AI.Vector B
 
 
 
-AI.Vector A && AI.Vector B
+* AI.Vector A && AI.Vector B
 Описание:  Свертка 
 
 Параметры:
@@ -848,7 +848,7 @@ AI.Vector A && AI.Vector B
 
 
 
-AI.Vector A || AI.Vector B
+* AI.Vector A || AI.Vector B
 Описание:  Корреляция 
 
 Параметры:
@@ -859,7 +859,7 @@ AI.Vector A || AI.Vector B
 
 
 
- !(AI.Vector A)
+* !(AI.Vector A)
 Описание:  Автокорреляция (неоптимально работает)
 
 Параметры:
@@ -871,20 +871,20 @@ AI.Vector A || AI.Vector B
 
 ## Свойства:
 
-Current
+* Current
  Описание:  Текущий элемент 
 
-Count
+* Count
  Описание:  Кол-во элементов, аналог N 
 
-IsReadOnly
+* IsReadOnly
  Описание:  Является коллекция только для чтения 
 
-DataInVector
+* DataInVector
  Описание:  Массив типа double содержащий отсчеты вектора 
 
-N
+* N
  Описание:  Размерность вектора 
 
-Int32)
+* [int i]
  Описание:  Доступ по индексу 
