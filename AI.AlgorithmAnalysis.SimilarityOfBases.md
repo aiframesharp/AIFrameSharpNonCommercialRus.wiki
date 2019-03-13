@@ -1,5 +1,5 @@
 _Пространство имен:_ 
-### AI.AlgorAnalise
+### AI.AlgorithmAnalysis
 Имя класса:
 ### SimilarityOfBases
 Описание класса:
