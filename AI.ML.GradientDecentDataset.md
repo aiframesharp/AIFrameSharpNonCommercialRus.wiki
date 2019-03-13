@@ -8,9 +8,10 @@ _Пространство имен:_
 
 ## Конструкторы:
 
+*  GradientDecentDataset()
+Описание:  Создает экземпляр GradientDecentDataset 
 
-
-* GradientDecentDataset(System.Collections.Generic.List{AI.Vector} xVector, System.Collections.Generic.List{AI.Vector} yVector)
+* GradientDecentDataset(System.Collections.Generic.List<AI.Vector> xVector, System.Collections.Generic.List<AI.Vector> yVector)
 Описание:  Создает экземпляр GradientDecentDataset 
 
 Параметры:
@@ -22,12 +23,6 @@ _Пространство имен:_
 
 ## Методы:
 
-
-
-* #ctor()
-Описание:  Создает экземпляр GradientDecentDataset 
-
-Параметры:
 
 
 
