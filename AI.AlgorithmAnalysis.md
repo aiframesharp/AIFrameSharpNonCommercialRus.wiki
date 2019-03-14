@@ -1,5 +1,5 @@
 Методы для анализа алгоритмов машинного обучения
 
 ## Классы:
-* [CorrelationAnalise](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AlgorithmAnalysis.CorrelationAnalise)
+* [CorrelationAnalysis](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AlgorithmAnalysis.CorrelationAnalysis)
 * [SimilarityOfBases](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AlgorithmAnalysis.SimilarityOfBases)
