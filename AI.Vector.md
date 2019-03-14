@@ -8,10 +8,10 @@ _Пространство имен:_
 
 ## Конструкторы:
 
-* Vector()
+* `public Vector()`
 Описание:  Создает вектор с нулями размерности 3
 
-* Vector(System.Double a)
+* `public Vector(System.Double a)`
 Описание:  Создает вектор размерности 1, со значением a 
 
 Параметры:
@@ -20,7 +20,7 @@ _Пространство имен:_
 
 
 
-* Vector(System.Int32 int32)
+* `public Vector(System.Int32 int32)`
 Описание:  Создает вектор с нулями размерности n 
 
 Параметры:
@@ -29,7 +29,7 @@ _Пространство имен:_
 
 
 
-* Vector(System.Double[] double[])
+* `public Vector(System.Double[] double[])`
 Описание:  Создает вектор на основе массива 
 
 Параметры:
@@ -38,7 +38,7 @@ _Пространство имен:_
 
 
 
-* Vector(System.String[] strVector)
+* `public Vector(System.String[] strVector)`
 Описание:  Создает вектор на основе строк, где каждая строка представляет число double 
 
 Параметры:
@@ -47,7 +47,7 @@ _Пространство имен:_
 
 
 
-* Vector(System.String textPath, System.Char separator)
+*`public Vector(System.String textPath, System.Char separator)`
 Описание:  Создает вектор на основе текстового файла, где лежат числа double 
 
 Параметры:
@@ -58,7 +58,7 @@ _Пространство имен:_
 
 
 
-* Vector(System.String textPath)
+* `public Vector(System.String textPath)`
 Описание:  Создает вектор на основе текстового файла, каждая строка представляет число double 
 
 Параметры:
