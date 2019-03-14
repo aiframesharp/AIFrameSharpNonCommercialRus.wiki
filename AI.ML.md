@@ -1,7 +1,7 @@
 Пространство имен, в котором собраны классы для машинного обучения
 
 ## Пространства имен: 
-* [Classifire](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.Classifire)
+* [Classifiers](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.Classifiers)
 * [Clasterisators](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.Clasterisators)
 * [Datasets](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.Datasets)
 * [NeuralNetwork](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.NeuralNetwork)
