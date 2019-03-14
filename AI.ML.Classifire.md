@@ -1,7 +1,7 @@
 Различные алгоритмы классификации:
 
 ##  Классы и интерфейсы:
-* Classifier
+* kNN
 * CorrelationClassifier
 * IClassifire
 * SimpleFLClassifier
