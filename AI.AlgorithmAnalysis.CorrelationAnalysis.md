@@ -1,7 +1,7 @@
 _Пространство имен:_ 
 ### AI.AlgorithmAnalysis
 Имя класса:
-### CorrelationAnalise
+### CorrelationAnalysis
 Описание класса:
  🔢   Корреляционный анализ (проверка ортогональности)  🔢 
 
