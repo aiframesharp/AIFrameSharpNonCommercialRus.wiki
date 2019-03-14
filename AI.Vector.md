@@ -47,7 +47,7 @@ _Пространство имен:_
 
 
 
-*`public Vector(System.String textPath, System.Char separator)`
+* `public Vector(System.String textPath, System.Char separator)`
 Описание:  Создает вектор на основе текстового файла, где лежат числа double 
 
 Параметры:
