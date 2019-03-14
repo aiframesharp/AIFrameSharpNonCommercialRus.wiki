@@ -1,4 +1,4 @@
-![Logo](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/Logo/AIBlack.png =100x100) 
+![Logo](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/Logo/AIBlack.png) 
 * Некоммерческая версия фреймворка для быстрой и легкой разработки систем искусственного интеллекта. 
 * Copyright (c) 2019 Понимаш З.А.
 * [Лицензия на фреймворк](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/blob/master/LICENSE)
