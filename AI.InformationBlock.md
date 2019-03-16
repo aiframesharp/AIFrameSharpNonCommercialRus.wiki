@@ -18,29 +18,29 @@ _Пространство имен:_
 
 ## Свойства:
 
- * TextInform
+ * TextInform   
  Описание:  Текстовая информация 
 
- * ImageInform
+ * ImageInform   
  Описание:  Графическая информация 
 
- * SingnalInform
+ * SingnalInform   
  Описание:  Информация в векторном виде 
 
- * MatrixInform
+ * MatrixInform   
  Описание:  Информация в матричном виде 
 
- * TensorInform
+ * TensorInform   
  Описание:  Информация в тензорном виде 
 
- * Flag
+ * Flag   
  Описание:  Найден ли ответ 
 
 
 ## Поля:
 
- * namedVar
+ * namedVar   
  Описание:  Именованные переменные 
 
- * mainVar
+ * mainVar   
  Описание:  Основная переменная 
