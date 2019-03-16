@@ -10,82 +10,63 @@ _Пространство имен:_
 
 
 
-* Sound()
+* Sound()  
 Описание:  Звук 
 
-Параметры:
+
+* SoundLoad(System.String path)  
+Описание:  Загрузка звука    
+Параметры:  
+Имя параметра: path   
+Описание параметра: Путь до файла   
 
 
 
-* SoundLoad(System.String path)
-Описание:  Загрузка звука 
-
-Параметры:
-Имя параметра: path
-Описание параметра: Путь до файла
-
-
-
-* SaveVector(System.String path, AI.Vector vector, System.Int32 fd)
-Описание:  Сохранение вектора как звука 
-
-Параметры:
-Имя параметра: path
-Описание параметра: 
-Имя параметра: vector
-Описание параметра: 
-Имя параметра: fd
-Описание параметра: 
+* SaveVector(System.String path, AI.Vector vector, System.Int32 fd)  
+Описание:  Сохранение вектора как звука    
+Параметры:   
+Имя параметра: path  
+Имя параметра: vector  
+Имя параметра: fd   
 
 
 
-* PlayVector(AI.Vector vector, System.Int32 fd)
-Описание:  Воcпроизведение 
+* PlayVector(AI.Vector vector, System.Int32 fd)   
+Описание:  Воcпроизведение    
+Параметры:   
+Имя параметра: vector    
+Имя параметра: fd   
 
-Параметры:
-Имя параметра: vector
-Описание параметра: 
-Имя параметра: fd
-Описание параметра: 
+## Поля:   
 
+ * chunkID    
+ Описание:  ID     
 
-## Поля:
+ * fileSize   
+ Описание:  Размер файла    
 
- * chunkID
- Описание:  ID 
+ * riffType   
+ Описание:  Тип    
 
- * fileSize
- Описание:  Размер файла 
+ * fmtID   
 
- * riffType
- Описание:  Тип 
+ * fmtSize     
 
- * fmtID
- Описание:   
+ * fmtCode     
 
- * fmtSize
- Описание:   
+ * channels   
+ Описание:  Каналы (число)    
 
- * fmtCode
- Описание:   
+ * sampleRate  
+ Описание:  Частота дискретизации   
 
- * channels
- Описание:  Каналы (число) 
+ * fmtAvgBPS  
+ Описание:  средний битрейт   
 
- * sampleRate
- Описание:  Частота дискретизации 
-
- * fmtAvgBPS
- Описание:  средний битрейт 
-
- * fmtBlockAlign
- Описание:   
+ * fmtBlockAlign   
 
  * bitDepth
- Описание:   
 
  * dataID
- Описание:   
 
  * dataSize
- Описание:   
