@@ -1,9 +1,3 @@
-Сентимент анализ на базе Bag-of-Words и нейросети.   
-   
-![Позитив](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/sentim.jpg)
-![Негатив](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/sentim_1.jpg)
-
-    
 _Пространство имен:_ 
 ### AI.NLP
 Имя класса:
@@ -60,4 +54,12 @@ _Пространство имен:_
   Описание:  Вектор, в котором все 0 кроме позиции слова    
 
   * Len   
-  Описание:  Длинна вектора/словаря 
+  Описание:  Длинна вектора/словаря   
+   
+--- 
+  
+Сентимент анализ на базе Bag-of-Words и нейросети.   
+   
+![Позитив](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/sentim.jpg)
+![Негатив](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/sentim_1.jpg)
+
