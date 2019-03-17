@@ -1,3 +1,9 @@
+Сентимент анализ на базе Bag-of-Words и нейросети.   
+   
+![Позитив](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/sentim.jpg)
+![Негатив](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/sentim_1.jpg)
+
+    
 _Пространство имен:_ 
 ### AI.NLP
 Имя класса:
