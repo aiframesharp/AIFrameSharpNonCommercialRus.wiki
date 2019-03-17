@@ -1,3 +1,8 @@
+Схожесть слов на базе w2v:   
+    
+![Похожие](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/w2v.jpg)
+![Непохожие](https://github.com/zaharPonimash/Img/blob/master/AIFrNet/NLP/w2v_1.jpg)    
+
 _Пространство имен:_ 
 ### AI.NLP
 Имя класса:
