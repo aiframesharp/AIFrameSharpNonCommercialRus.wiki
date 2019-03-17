@@ -1,5 +1,5 @@
 Аппроксимация функций
 
 ## Классы:
-* PolyAppr
-* RBFAppr
+* [PolyAppr](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.Approximation.PolyAppr)
+* [RBFAppr](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.Approximation.RBFAppr)
