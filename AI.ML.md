@@ -9,6 +9,6 @@
 
 ## Классы:
 * [Distance](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.Distance)
-* 👍 [GradientDecent](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.GradientDecent)
+* [GradientDecent](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.GradientDecent)
 * [GradientDecentDataset](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.GradientDecentDataset)
-* 🥇 [LinearAutocoder](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.LinearAutocoder)
+* [LinearAutocoder](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.ML.LinearAutocoder)
