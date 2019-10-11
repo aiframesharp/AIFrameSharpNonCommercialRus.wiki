@@ -1,5 +1,5 @@
 # AIFrameSharpNonCommercialRus
-Первая версия фреймворка для быстрой и легкой разработки систем искусственного интеллекта.
+Вторая версия фреймворка для быстрой и легкой разработки систем искусственного интеллекта.
 
 ## **Пространства имен:**
 * [AdditionalFunctions](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus/wiki/AI.AdditionalFunctions) — Дополнительные функции, которые выполняются поэлементно
