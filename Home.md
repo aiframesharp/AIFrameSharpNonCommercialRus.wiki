@@ -1,7 +1,6 @@
 # AIFrameSharpNonCommercialRus
 Вторая версия фреймворка для быстрой и легкой разработки систем искусственного интеллекта.
 * [Скомпилированная версия + обертка под Dlib(x64 .Net Framework 4.6.1)](https://github.com/aiframesharp/AIFrameSharpNonCommercialRus)
-* [Страница проекта в NuGet](https://www.nuget.org/packages/AI)
 
 
 ## **Пространства имен:**
